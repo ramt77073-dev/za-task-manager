@@ -4,13 +4,21 @@ A full-stack Task Manager application built using FastAPI, MOngoDB, HTML, CSS, a
 
 ## Features
 
--Add Task
--View Tasks
--Update Task
--Delete Task
--Mark Task as Completed
--Priority
--Due Date
+- User Signup
+- User Login
+- JWT Authentication
+- Logout
+- Add Task
+- View Tasks
+- Update Task
+- Delete Task
+- Mark Task as Completed
+- Search Task
+- Filter by Pending / Completd
+- Filter by Priority
+- Protected Task APIs
+- User-specific task data
+- Due Date
 - FastAPI Backend
 - MongoDB Database
 - Frontend using HTML, CSS, JavaScript
